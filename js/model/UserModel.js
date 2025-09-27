@@ -1,3 +1,5 @@
+"use strict";
+
 export default class UserModel {
     constructor(name) {
         this.name = name;
